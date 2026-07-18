@@ -2,7 +2,7 @@
 
 ## 1. PROJECT OVERVIEW
 
-The Countries Data Pipeline is a robust, end-to-end Data Engineering project designed to extract, transform, and analyze global country data. Built using Python, this project implements a complete ETL (Extract, Transform, Load/Analyze) architecture, strictly adhering to industry best practices, clean code principles, and modular design. 
+The Countries Data Pipeline is a A small end-to-end ETL project developed to practice Data Engineering concepts using Python and the REST Countries API. designed to extract, transform, and analyze global country data. Built using Python, this project implements a complete ETL (Extract, Transform, Load/Analyze) architecture, strictly adhering to industry best practices, clean code principles, and modular design. 
 
 This repository serves as the foundational artifact of a comprehensive Data Engineering roadmap, demonstrating proficiency in Python programming, REST API integration, data manipulation using Pandas, and software architecture. The primary objective is not merely to generate a flat file, but to architect a scalable, maintainable, and highly decoupled pipeline that mirrors production-level systems.
 
@@ -76,7 +76,7 @@ countries-data-pipeline/
 ### Directory Roles:
 *   **`data/`**: Simulates a data lake. It is ignored by version control (except `.gitkeep`) to prevent committing large datasets or sensitive information.
 *   **`notebooks/`**: Houses the exploratory phase. Code here is meant for human analysis and prototyping, never for production execution.
-*   **`scripts/`**: Contains the production-ready Python modules.
+*   **`scripts/`**: Contains the organized following common Data Engineering practices Python modules.
 
 ---
 
